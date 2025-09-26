@@ -1,0 +1,53 @@
+# ================================================
+# ARQUIVO DE TESTE PARA HOMOLOGAÇÃO
+# ================================================
+# Em homologação, o SEFAZ exige que:
+# - Nome do destinatário seja: NF-E EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL
+# - CNPJ pode ser qualquer um válido
+# ================================================
+
+# DADOS DA NOTA
+numero_nfe: 9001
+serie: 1
+natureza_operacao: Venda de mercadoria - TESTE HOMOLOGACAO
+
+# DADOS DO CLIENTE (HOMOLOGAÇÃO)
+cliente_nome: NF-E EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL
+cliente_cnpj: 99999999000191
+cliente_endereco: RUA TESTE HOMOLOGACAO
+cliente_numero: 999
+cliente_bairro: CENTRO
+cliente_cidade: SAO PAULO
+cliente_codigo_cidade: 3550308
+cliente_uf: SP
+cliente_cep: 01000-000
+cliente_telefone: 11 99999-9999
+cliente_email: teste@homologacao.com.br
+
+# PRODUTO TESTE 1
+produto_codigo: TESTE-001
+produto_descricao: PRODUTO TESTE HOMOLOGACAO 001
+produto_ncm: 32089010
+produto_cfop: 5102
+produto_unidade: UN
+produto_quantidade: 1
+produto_valor_unitario: 100.00
+
+# PRODUTO TESTE 2
+produto_codigo: TESTE-002
+produto_descricao: PRODUTO TESTE HOMOLOGACAO 002
+produto_ncm: 32089010
+produto_cfop: 5102
+produto_unidade: UN
+produto_quantidade: 2
+produto_valor_unitario: 50.00
+
+# TRANSPORTE
+modalidade_frete: CIF
+
+# PAGAMENTO
+forma_pagamento: dinheiro
+prazo_pagamento: vista
+
+# INFORMAÇÕES ADICIONAIS
+observacoes: NOTA FISCAL EMITIDA EM AMBIENTE DE HOMOLOGACAO - SEM VALOR FISCAL - TESTE DO SISTEMA AUTOMATICO

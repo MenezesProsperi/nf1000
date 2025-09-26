@@ -1,0 +1,279 @@
+NFe xmlns= http://www.portalfiscal.inf.br/nfe  // Grupo raiz da Nota Fiscal Eletrônica - define namespace do padrão nacional
+infNFe Id= NFe35250914674829000184550010000040011198584543  // Informações da NFe - chave de acesso única de 44 dígitos
+infNFe versao= 4.00  // Versão do leiaute da NFe conforme Manual de Orientação da Receita Federal
+ide  // Grupo de identificação da NF-e - dados básicos da nota fiscal
+cUF= 35  // Código da UF do emitente do documento fiscal (35 = São Paulo)
+cNF= 19858454  // Código numérico aleatório para segurança da NFe (8 dígitos)
+natOp= Venda de mercadoria adquirida ou recebida de terceiros  // Descrição da natureza da operação fiscal
+mod= 55  // Código do modelo do documento fiscal (55 = NFe)
+serie= 1  // Série do documento fiscal - identifica conjunto de numeração
+nNF= 4001  // Número sequencial da nota fiscal na série
+dhEmi= 2025-09-24T14:48:51-03:00  // Data e hora de emissão da NFe no formato ISO 8601
+tpNF= 1  // Tipo da NFe (1=Saída, 0=Entrada)
+idDest= 1  // Identificador de local de destino (1=Operação interna, 2=Interestadual, 3=Exterior)
+cMunFG= 3550308  // Código do município de ocorrência do fato gerador do ICMS (São Paulo/SP)
+tpImp= 1  // Tipo de impressão do DANFE (1=Retrato, 2=Paisagem)
+tpEmis= 1  // Tipo de emissão da NFe (1=Emissão normal)
+cDV= 3  // Dígito verificador da chave de acesso da NFe
+tpAmb= 1  // Ambiente de processamento (1=Produção, 2=Homologação)
+finNFe= 1  // Finalidade da emissão (1=Normal, 2=Complementar, 3=Ajuste, 4=Devolução/Retorno)
+indFinal= 0  // Indicador de consumidor final (0=Não, 1=Sim)
+indPres= 3  // Indicador de presença do comprador (0=Não se aplica, 1=Presencial, 2=Internet, 3=Teleatendimento, 4=Domicilio, 5=Operação mista, 9=Outros)
+procEmi= 0  // Processo de emissão da NFe (0=Aplicativo do contribuinte, 1=Avulsa pela Fazenda, 2=Avulsa pelo contribuinte, 3=Aplicativo do Fisco)
+verProc= 1.0  // Versão do processo de emissão da NFe
+emit  // Grupo de identificação do emitente da NFe
+CNPJ= 14674829000184  // CNPJ do emitente - Cadastro Nacional de Pessoa Jurídica
+xNome= MP COMERCIO DE TINTAS EPOXI LTDA  // Razão social ou nome do emitente
+xFant= A CASA DO EPOXI  // Nome fantasia do emitente
+enderEmit  // Grupo de endereço do emitente
+xLgr= Rua Siqueira Bueno  // Logradouro do endereço do emitente
+nro= 1326  // Número do endereço do emitente
+xBairro= Mooca  // Bairro do endereço do emitente
+cMun= 3550308  // Código do município do emitente conforme tabela IBGE (São Paulo/SP)
+xMun= São Paulo  // Nome do município do emitente
+UF= SP  // Sigla da Unidade da Federação do emitente
+CEP= 03173010  // Código de Endereçamento Postal do emitente
+cPais= 1058  // Código do país do emitente (1058 = Brasil)
+xPais= BRASIL  // Nome do país do emitente
+IE= 118563285111  // Inscrição Estadual do emitente
+CRT= 1  // Código de Regime Tributário (1=Simples Nacional, 2=Simples Nacional - excesso, 3=Regime Normal)
+dest  // Grupo de identificação do destinatário da NFe
+CNPJ= 47152982000109  // CNPJ do destinatário - Cadastro Nacional de Pessoa Jurídica
+xNome= DMB Constru��es Ltda EPP
+enderDest  // Grupo de endereço do destinatário
+xLgr= Al Venezuela  // Logradouro do endereço do destinatário
+nro= 458  // Número do endereço do destinatário
+xBairro= Alphaville  // Bairro do endereço do destinatário
+cMun= 3505708  // Código do município do destinatário conforme tabela IBGE (Barueri/SP)
+xMun= Barueri  // Nome do município do destinatário
+UF= SP  // Sigla da Unidade da Federação do destinatário
+CEP= 06470280  // Código de Endereçamento Postal do destinatário
+cPais= 1058  // Código do país do destinatário (1058 = Brasil)
+xPais= BRASIL  // Nome do país do destinatário
+fone= 1197383680  // Telefone do destinatário
+indIEDest= 1  // Indicador da IE do destinatário (1=Contribuinte ICMS, 2=Isento, 9=Não contribuinte)
+IE= 206797914110  // Inscrição Estadual do destinatário
+email= comercial@dmbconstrutora.com.br  // Email do destinatário
+det nItem= 1  // Detalhamento de produtos e serviços - item número 1
+prod  // Grupo de informações do produto ou serviço
+cProd= RAL6017-15L  // Código do produto ou serviço do emitente
+cEAN= SEM GTIN  // GTIN (Global Trade Item Number) do produto, informar 'SEM GTIN' caso não possua
+xProd= TINTA EPOXI DUPLA FUN��O 15L RAL 6017  // Descrição do produto ou serviço
+NCM= 32089010  // Código NCM (Nomenclatura Comum do Mercosul) do produto
+CFOP= 5405  // Código Fiscal de Operações e Prestações - venda de mercadoria adquirida de terceiros
+uCom= UN  // Unidade comercial do produto (UN = Unidade)
+qCom= 2.0000  // Quantidade comercial do produto
+vUnCom= 1375.2000000000  // Valor unitário de comercialização do produto
+vProd= 2750.40  // Valor total bruto dos produtos ou serviços
+cEANTrib= SEM GTIN  // GTIN da unidade tributável, informar 'SEM GTIN' caso não possua
+uTrib= UN  // Unidade tributável do produto
+qTrib= 2.0000  // Quantidade tributável do produto
+vUnTrib= 1375.2000000000  // Valor unitário de tributação do produto
+indTot= 1  // Indica se valor do item compõe valor total da NFe (1=Sim, 0=Não)
+imposto  // Grupo de tributos incidentes no produto ou serviço
+ICMS  // Grupo de informações do ICMS
+ICMSSN101  // Grupo de ICMS para empresas do Simples Nacional - CST 101
+orig= 0  // Origem da mercadoria (0=Nacional, exceto as indicadas nos códigos 3,4,5 e 8)
+CSOSN= 101  // Código de Situação da Operação no Simples Nacional (101=Tributada pelo Simples Nacional com permissão de crédito)
+pCredSN= 0.00  // Alíquota aplicável de cálculo do crédito (Simples Nacional)
+vCredICMSSN= 0.00  // Valor crédito do ICMS que pode ser aproveitado nos termos do art. 23 da LC 123
+IPI  // Grupo de informações do IPI
+cEnq= 999  // Classe de enquadramento do IPI para Cigarros e Bebidas (999=Outros)
+IPITrib  // Grupo de IPI tributado
+CST= 99  // Código da Situação Tributária do IPI (99=Outras)
+vBC= 2750.40  // Valor da Base de Cálculo do IPI
+pIPI= 0.0000  // Alíquota do IPI
+vIPI= 0.00  // Valor do IPI
+PIS  // Grupo de informações do PIS
+PISOutr  // Grupo de PIS para outras operações
+CST= 99  // Código de Situação Tributária do PIS (99=Outras operações)
+vBC= 0.00  // Valor da Base de Cálculo do PIS
+pPIS= 0.0000  // Alíquota do PIS
+vPIS= 0.00  // Valor do PIS
+COFINS  // Grupo de informações da COFINS
+COFINSOutr  // Grupo de COFINS para outras operações
+CST= 99  // Código de Situação Tributária da COFINS (99=Outras operações)
+vBC= 0.00  // Valor da Base de Cálculo da COFINS
+pCOFINS= 0.0000  // Alíquota da COFINS
+vCOFINS= 0.00  // Valor da COFINS
+det nItem= 2  // Detalhamento de produtos e serviços - item número 2
+prod  // Grupo de informações do produto ou serviço
+cProd= CAT-3L  // Código do produto ou serviço do emitente
+cEAN= SEM GTIN  // GTIN (Global Trade Item Number) do produto, informar 'SEM GTIN' caso não possua
+xProd= CATALISADOR 3 LTS  // Descrição do produto ou serviço
+NCM= 32089010  // Código NCM (Nomenclatura Comum do Mercosul) do produto
+CFOP= 5405  // Código Fiscal de Operações e Prestações - venda de mercadoria adquirida de terceiros
+uCom= UN  // Unidade comercial do produto (UN = Unidade)
+qCom= 2.0000  // Quantidade comercial do produto
+vUnCom= 343.8000000000  // Valor unitário de comercialização do produto
+vProd= 687.60  // Valor total bruto dos produtos ou serviços
+cEANTrib= SEM GTIN  // GTIN da unidade tributável, informar 'SEM GTIN' caso não possua
+uTrib= UN  // Unidade tributável do produto
+qTrib= 2.0000  // Quantidade tributável do produto
+vUnTrib= 343.8000000000  // Valor unitário de tributação do produto
+indTot= 1  // Indica se valor do item compõe valor total da NFe (1=Sim, 0=Não)
+imposto  // Grupo de tributos incidentes no produto ou serviço
+ICMS  // Grupo de informações do ICMS
+ICMSSN101  // Grupo de ICMS para empresas do Simples Nacional - CST 101
+orig= 0  // Origem da mercadoria (0=Nacional, exceto as indicadas nos códigos 3,4,5 e 8)
+CSOSN= 101  // Código de Situação da Operação no Simples Nacional (101=Tributada pelo Simples Nacional com permissão de crédito)
+pCredSN= 0.00  // Alíquota aplicável de cálculo do crédito (Simples Nacional)
+vCredICMSSN= 0.00  // Valor crédito do ICMS que pode ser aproveitado nos termos do art. 23 da LC 123
+IPI  // Grupo de informações do IPI
+cEnq= 999  // Classe de enquadramento do IPI para Cigarros e Bebidas (999=Outros)
+IPITrib  // Grupo de IPI tributado
+CST= 99  // Código da Situação Tributária do IPI (99=Outras)
+vBC= 687.60  // Valor da Base de Cálculo do IPI
+pIPI= 0.0000  // Alíquota do IPI
+vIPI= 0.00  // Valor do IPI
+PIS  // Grupo de informações do PIS
+PISOutr  // Grupo de PIS para outras operações
+CST= 99  // Código de Situação Tributária do PIS (99=Outras operações)
+vBC= 0.00  // Valor da Base de Cálculo do PIS
+pPIS= 0.0000  // Alíquota do PIS
+vPIS= 0.00  // Valor do PIS
+COFINS  // Grupo de informações da COFINS
+COFINSOutr  // Grupo de COFINS para outras operações
+CST= 99  // Código de Situação Tributária da COFINS (99=Outras operações)
+vBC= 0.00  // Valor da Base de Cálculo da COFINS
+pCOFINS= 0.0000  // Alíquota da COFINS
+vCOFINS= 0.00  // Valor da COFINS
+det nItem= 3  // Detalhamento de produtos e serviços - item número 3
+prod  // Grupo de informações do produto ou serviço
+cProd= RAL3013-3L  // Código do produto ou serviço do emitente
+cEAN= SEM GTIN  // GTIN (Global Trade Item Number) do produto, informar 'SEM GTIN' caso não possua
+xProd= TINTA EPOXI DUPLA FUN��O 3L RAL 3013  // Descrição do produto ou serviço
+NCM= 32089010  // Código NCM (Nomenclatura Comum do Mercosul) do produto
+CFOP= 5405  // Código Fiscal de Operações e Prestações - venda de mercadoria adquirida de terceiros
+uCom= UN  // Unidade comercial do produto (UN = Unidade)
+qCom= 2.0000  // Quantidade comercial do produto
+vUnCom= 319.0000000000  // Valor unitário de comercialização do produto
+vProd= 638.00  // Valor total bruto dos produtos ou serviços
+cEANTrib= SEM GTIN  // GTIN da unidade tributável, informar 'SEM GTIN' caso não possua
+uTrib= UN  // Unidade tributável do produto
+qTrib= 2.0000  // Quantidade tributável do produto
+vUnTrib= 319.0000000000  // Valor unitário de tributação do produto
+indTot= 1  // Indica se valor do item compõe valor total da NFe (1=Sim, 0=Não)
+imposto  // Grupo de tributos incidentes no produto ou serviço
+ICMS  // Grupo de informações do ICMS
+ICMSSN101  // Grupo de ICMS para empresas do Simples Nacional - CST 101
+orig= 0  // Origem da mercadoria (0=Nacional, exceto as indicadas nos códigos 3,4,5 e 8)
+CSOSN= 101  // Código de Situação da Operação no Simples Nacional (101=Tributada pelo Simples Nacional com permissão de crédito)
+pCredSN= 0.00  // Alíquota aplicável de cálculo do crédito (Simples Nacional)
+vCredICMSSN= 0.00  // Valor crédito do ICMS que pode ser aproveitado nos termos do art. 23 da LC 123
+IPI  // Grupo de informações do IPI
+cEnq= 999  // Classe de enquadramento do IPI para Cigarros e Bebidas (999=Outros)
+IPITrib  // Grupo de IPI tributado
+CST= 99  // Código da Situação Tributária do IPI (99=Outras)
+vBC= 638.00  // Valor da Base de Cálculo do IPI
+pIPI= 0.0000  // Alíquota do IPI
+vIPI= 0.00  // Valor do IPI
+PIS  // Grupo de informações do PIS
+PISOutr  // Grupo de PIS para outras operações
+CST= 99  // Código de Situação Tributária do PIS (99=Outras operações)
+vBC= 0.00  // Valor da Base de Cálculo do PIS
+pPIS= 0.0000  // Alíquota do PIS
+vPIS= 0.00  // Valor do PIS
+COFINS  // Grupo de informações da COFINS
+COFINSOutr  // Grupo de COFINS para outras operações
+CST= 99  // Código de Situação Tributária da COFINS (99=Outras operações)
+vBC= 0.00  // Valor da Base de Cálculo da COFINS
+pCOFINS= 0.0000  // Alíquota da COFINS
+vCOFINS= 0.00  // Valor da COFINS
+det nItem= 4  // Detalhamento de produtos e serviços - item número 4
+prod  // Grupo de informações do produto ou serviço
+cProd= CAT-0.6L  // Código do produto ou serviço do emitente
+cEAN= SEM GTIN  // GTIN (Global Trade Item Number) do produto, informar 'SEM GTIN' caso não possua
+xProd= CATALISADOR 600ML  // Descrição do produto ou serviço
+NCM= 32089010  // Código NCM (Nomenclatura Comum do Mercosul) do produto
+CFOP= 5405  // Código Fiscal de Operações e Prestações - venda de mercadoria adquirida de terceiros
+uCom= UN  // Unidade comercial do produto (UN = Unidade)
+qCom= 2.0000  // Quantidade comercial do produto
+vUnCom= 78.0000000000  // Valor unitário de comercialização do produto
+vProd= 156.00  // Valor total bruto dos produtos ou serviços
+cEANTrib= SEM GTIN  // GTIN da unidade tributável, informar 'SEM GTIN' caso não possua
+uTrib= UN  // Unidade tributável do produto
+qTrib= 2.0000  // Quantidade tributável do produto
+vUnTrib= 78.0000000000  // Valor unitário de tributação do produto
+indTot= 1  // Indica se valor do item compõe valor total da NFe (1=Sim, 0=Não)
+imposto  // Grupo de tributos incidentes no produto ou serviço
+ICMS  // Grupo de informações do ICMS
+ICMSSN101  // Grupo de ICMS para empresas do Simples Nacional - CST 101
+orig= 0  // Origem da mercadoria (0=Nacional, exceto as indicadas nos códigos 3,4,5 e 8)
+CSOSN= 101  // Código de Situação da Operação no Simples Nacional (101=Tributada pelo Simples Nacional com permissão de crédito)
+pCredSN= 0.00  // Alíquota aplicável de cálculo do crédito (Simples Nacional)
+vCredICMSSN= 0.00  // Valor crédito do ICMS que pode ser aproveitado nos termos do art. 23 da LC 123
+IPI  // Grupo de informações do IPI
+cEnq= 999  // Classe de enquadramento do IPI para Cigarros e Bebidas (999=Outros)
+IPITrib  // Grupo de IPI tributado
+CST= 99  // Código da Situação Tributária do IPI (99=Outras)
+vBC= 156.00  // Valor da Base de Cálculo do IPI
+pIPI= 0.0000  // Alíquota do IPI
+vIPI= 0.00  // Valor do IPI
+PIS  // Grupo de informações do PIS
+PISOutr  // Grupo de PIS para outras operações
+CST= 99  // Código de Situação Tributária do PIS (99=Outras operações)
+vBC= 0.00  // Valor da Base de Cálculo do PIS
+pPIS= 0.0000  // Alíquota do PIS
+vPIS= 0.00  // Valor do PIS
+COFINS  // Grupo de informações da COFINS
+COFINSOutr  // Grupo de COFINS para outras operações
+CST= 99  // Código de Situação Tributária da COFINS (99=Outras operações)
+vBC= 0.00  // Valor da Base de Cálculo da COFINS
+pCOFINS= 0.0000  // Alíquota da COFINS
+vCOFINS= 0.00  // Valor da COFINS
+total  // Grupo de valores totais da NFe
+ICMSTot  // Grupo de totais referentes ao ICMS
+vBC= 0.00  // Base de Cálculo do ICMS
+vICMS= 0.00  // Valor total do ICMS
+vICMSDeson= 0.00  // Valor total do ICMS desonerado
+vFCP= 0.00  // Valor total do Fundo de Combate à Pobreza (FCP)
+vBCST= 0.00  // Base de Cálculo do ICMS ST
+vST= 0.00  // Valor total do ICMS Substituição Tributária
+vFCPST= 0.00  // Valor total do FCP retido por Substituição Tributária
+vFCPSTRet= 0.00  // Valor total do FCP retido anteriormente por ST
+vProd= 4232.00  // Valor total dos produtos e serviços
+vFrete= 0.00  // Valor total do frete
+vSeg= 0.00  // Valor total do seguro
+vDesc= 0.00  // Valor total do desconto
+vII= 0.00  // Valor total do Imposto de Importação
+vIPI= 0.00  // Valor total do IPI
+vIPIDevol= 0.00  // Valor total do IPI devolvido
+vPIS= 0.00  // Valor total do PIS
+vCOFINS= 0.00  // Valor total da COFINS
+vOutro= 0.00  // Outras despesas acessórias
+vNF= 4232.00  // Valor total da Nota Fiscal
+transp  // Grupo de informações do transporte
+modFrete= 1  // Modalidade do frete (1=CIF, 2=FOB, 3=Terceiros, 4=Próprio remetente, 9=Sem frete)
+cobr  // Grupo de informações de cobrança
+fat  // Grupo de informações da fatura
+nFat= 4001  // Número da fatura
+vOrig= 4232.00  // Valor original da fatura
+vDesc= 0.00  // Valor do desconto da fatura
+vLiq= 4232.00  // Valor líquido da fatura
+dup  // Grupo de informações das duplicatas
+nDup= 001  // Número da duplicata
+dVenc= 2025-10-22  // Data de vencimento da parcela
+vDup= 4232.00  // Valor da duplicata
+pag  // Grupo de informações de pagamento
+detPag  // Detalhamento da forma de pagamento
+indPag= 1  // Indicador da forma de pagamento (0=Pagamento à vista, 1=Pagamento à prazo)
+tPag= 15  // Forma de pagamento (15=Boleto bancário)
+vPag= 4232.00  // Valor do pagamento
+vTroco= 0.00  // Valor do troco
+infAdic  // Grupo de informações adicionais
+infCpl= DOCUMENTO EMITIDO POR ME OU EPP OPTANTE PELO SIMPLES NACIONAL N�O GERA DIREITO A CR�DITO FISCAL DE ISS E IPI. CONF ART 313 RICMS VENDA DE TINTAS EPOXI RAL 6017 e RAL 3013 COM CATALISADORES SEPARADOSPAGAMENTO: BOLETO BANC�RIO EM 28 DIAS �TEISFRETE: POR CONTA DO DESTINAT�RIO  // Informações complementares de interesse do contribuinte
+Signature xmlns= http://www.w3.org/2000/09/xmldsig#  // Assinatura digital da NFe conforme padrão XML Digital Signature
+SignedInfo  // Informações da assinatura digital
+CanonicalizationMethod Algorithm= http://www.w3.org/TR/2001/REC-xml-c14n-20010315  // Método de canonicalização XML
+SignatureMethod Algorithm= http://www.w3.org/2000/09/xmldsig#rsa-sha1  // Algoritmo de assinatura digital (RSA com SHA-1)
+Reference URI= #NFe35250914674829000184550010000040011198584543  // Referência ao elemento assinado (chave de acesso da NFe)
+Transforms  // Transformações aplicadas antes da assinatura
+Transform Algorithm= http://www.w3.org/2000/09/xmldsig#enveloped-signature  // Transformação enveloped signature
+Transform Algorithm= http://www.w3.org/TR/2001/REC-xml-c14n-20010315  // Transformação de canonicalização
+DigestMethod Algorithm= http://www.w3.org/2000/09/xmldsig#sha1  // Algoritmo de hash utilizado (SHA-1)
+DigestValue= GQOSqd4FZ+7bc67gpcq33kVqwI4=  // Valor do hash dos dados assinados
+SignatureValue= OQR950ZRGlkk2HNBnI/AOqU7Ib3a3vAYk++R20G4/DTLeB/vkcvIoMqhN3b6p1AJ58tsjhVEz8c1EGEdI+I7XfOcSl9cXT5HNaUTEcl8RpA1yqXAKEr7M6wd/eIPHX7Y27HmzLwpQ1dWoWHBqNDAI164DWxrRRm+jE69RiBQaGOTjH0gfiO7u2HQOdskN6faQB5Giksq/qubMNwDDx87w3GFCs5D+nnSAb1ybT5Ahm4YVFZeLGEMj9dhxAKMtejGGOJ0nAOMxamEGTfiSslbrODg6R7Yt6aGb4bXTqg1C1EwAy9KHAscDR1a4ID4M7x4uNrboWIZz6/k5HYqObuPlw==  // Valor da assinatura digital
+KeyInfo  // Informações da chave pública utilizada na assinatura
+X509Data  // Dados do certificado digital X.509
+X509Certificate= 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  // Certificado digital X.509 em formato Base64 utilizado para assinatura da NFe

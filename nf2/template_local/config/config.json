@@ -1,0 +1,16 @@
+{
+  "sistema": {
+    "diretorio_base": "/home/andre/Desktop/projetos/template_local",
+    "node_path": "/home/andre/.nvm/versions/node/v22.19.0/bin/node",
+    "modelo_ia": "claude-sonnet-4-20250514",
+    "api_version": "2023-06-01",
+    "timeout_segundos": 300,
+    "max_iteracoes": 30,
+    "converter_caminhos": true
+  },
+  "servidor": {
+    "nome": "Servidor de Arquivos Locais",
+    "descricao": "Gerencia arquivos e pastas no sistema local",
+    "caminho_relativo": "servidor_mcp/dist/index.js"
+  }
+}

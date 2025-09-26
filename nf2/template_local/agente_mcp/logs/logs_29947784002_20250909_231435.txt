@@ -1,0 +1,77 @@
+[2025-09-09 23:14:35.858] ============================================================
+[2025-09-09 23:14:35.858] SISTEMA DE LOGGING INICIADO
+[2025-09-09 23:14:35.858] Sessão: 29947784002
+[2025-09-09 23:14:35.858] Data/Hora: 2025-09-09 23:14:35
+[2025-09-09 23:14:35.858] Arquivo: logs_29947784002_20250909_231435.txt
+[2025-09-09 23:14:35.858] ============================================================
+
+[2025-09-09 23:14:44.244] ============================== NOVA CONVERSA ==============================
+[2025-09-09 23:14:44.244] [USUARIO→SISTEMA] Mensagem recebida (10 chars)
+[2025-09-09 23:14:44.244]   → Preview: Boa noite!
+[2025-09-09 23:14:44.245] [SISTEMA→IA] Enviando prompt para API Claude (4246 chars)
+[2025-09-09 23:14:47.752] [IA→SISTEMA] Resposta recebida (318 chars) em 3.507s
+[2025-09-09 23:14:47.752]   → Preview: <usuario>
+Boa noite! 🌙
+
+Como posso ajudá-lo hoje? Posso conversar sobre diversos assuntos ou ajudar ...
+[2025-09-09 23:14:47.752] [LOOP] Iteração 1 - Tempo decorrido: 0.0s
+[2025-09-09 23:14:47.753] [PROCESSAMENTO] Marcadores detectados: <usuario>:1
+[2025-09-09 23:14:47.753] [SISTEMA→USUARIO] Exibindo mensagem (297 chars)
+[2025-09-09 23:14:47.753]   → Preview: Boa noite! 🌙
+
+Como posso ajudá-lo hoje? Posso conv...
+[2025-09-09 23:14:47.753] ==================== FIM DA CONVERSA ====================
+[2025-09-09 23:14:47.753]   → Total de iterações: 1
+[2025-09-09 23:14:47.753]   → Tempo total: 3.509s
+[2025-09-09 23:14:47.753] 
+[2025-09-09 23:16:19.616] ============================== NOVA CONVERSA ==============================
+[2025-09-09 23:16:19.616] [USUARIO→SISTEMA] Mensagem recebida (94 chars)
+[2025-09-09 23:16:19.616]   → Preview: preciso que voce analise o conteúdo do arquivo "mi...
+[2025-09-09 23:16:19.616] [SISTEMA→IA] Enviando prompt para API Claude (4739 chars)
+[2025-09-09 23:16:27.105] [IA→SISTEMA] Resposta recebida (807 chars) em 7.489s
+[2025-09-09 23:16:27.105]   → Preview: <contexto-mcp>
+O usuário está solicitando que eu analise o conteúdo do arquivo "misterio.txt" e info...
+[2025-09-09 23:16:27.106] [LOOP] Iteração 1 - Tempo decorrido: 0.0s
+[2025-09-09 23:16:27.106] [PROCESSAMENTO] Marcadores detectados: <usuario>:1 <mcp>:1 <contexto-mcp>:1
+[2025-09-09 23:16:27.106] [CONTEXTO-MCP] Adicionando contexto (289 chars)
+[2025-09-09 23:16:27.106]   → Preview: O usuário está solicitando que eu analise o conteú...
+[2025-09-09 23:16:27.106] [INFO] Ignorando <usuario> pois há comandos <mcp> para processar primeiro
+[2025-09-09 23:16:27.106] [MCP] Comando a executar: "ler misterio.txt"
+[2025-09-09 23:16:27.158] [MCP→SERVIDOR] Enviando comando para servidor MCP
+[2025-09-09 23:16:27.159]   → Comando: ler ('misterio.txt',)
+[2025-09-09 23:16:27.160] [SERVIDOR→MCP] Resposta recebida (34 chars) em 0.002s
+[2025-09-09 23:16:27.160]   → Preview: A ignorância é o segredo da magia.
+[2025-09-09 23:16:27.160] [SISTEMA→IA] Enviando resultados MCP (60 chars)
+[2025-09-09 23:16:27.161] [SISTEMA→IA] Enviando prompt para API Claude (5318 chars)
+[2025-09-09 23:16:33.813] [IA→SISTEMA] Resposta recebida (853 chars) em 6.653s
+[2025-09-09 23:16:33.813]   → Preview: <usuario>
+Encontrei o conteúdo do arquivo "misterio.txt"! 🔮
+
+O arquivo contém a seguinte frase:
+**"A...
+[2025-09-09 23:16:33.814] [LOOP] Iteração 2 - Tempo decorrido: 6.7s
+[2025-09-09 23:16:33.814] [PROCESSAMENTO] Marcadores detectados: <usuario>:1 <contexto-mcp>:1
+[2025-09-09 23:16:33.814] [CONTEXTO-MCP] Adicionando contexto (473 chars)
+[2025-09-09 23:16:33.814]   → Preview: [23:16:32] TAREFA CONCLUÍDA: Consegui ler com suce...
+[2025-09-09 23:16:33.814] [SISTEMA→USUARIO] Exibindo mensagem (326 chars)
+[2025-09-09 23:16:33.814]   → Preview: Encontrei o conteúdo do arquivo "misterio.txt"! 🔮
+...
+[2025-09-09 23:16:33.815] ==================== FIM DA CONVERSA ====================
+[2025-09-09 23:16:33.815]   → Total de iterações: 2
+[2025-09-09 23:16:33.815]   → Tempo total: 14.199s
+[2025-09-09 23:16:33.815] 
+[2025-09-09 23:18:23.363] ============================== NOVA CONVERSA ==============================
+[2025-09-09 23:18:23.363] [USUARIO→SISTEMA] Mensagem recebida (78 chars)
+[2025-09-09 23:18:23.363]   → Preview: exatamente! incrível a sua análise! você é um aten...
+[2025-09-09 23:18:23.364] [SISTEMA→IA] Enviando prompt para API Claude (5215 chars)
+[2025-09-09 23:20:43.354] [IA→SISTEMA] Resposta recebida (596 chars) em 139.990s
+[2025-09-09 23:20:43.354]   → Preview: <usuario>
+Muito obrigado pelo elogio! 😊 Fico realmente feliz em saber que pude ajudar de forma útil!...
+[2025-09-09 23:20:43.354] [LOOP] Iteração 1 - Tempo decorrido: 0.0s
+[2025-09-09 23:20:43.355] [PROCESSAMENTO] Marcadores detectados: <usuario>:1
+[2025-09-09 23:20:43.355] [SISTEMA→USUARIO] Exibindo mensagem (575 chars)
+[2025-09-09 23:20:43.355]   → Preview: Muito obrigado pelo elogio! 😊 Fico realmente feliz...
+[2025-09-09 23:20:43.355] ==================== FIM DA CONVERSA ====================
+[2025-09-09 23:20:43.355]   → Total de iterações: 1
+[2025-09-09 23:20:43.355]   → Tempo total: 139.992s
+[2025-09-09 23:20:43.355] 

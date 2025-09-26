@@ -1,0 +1,55 @@
+[2025-09-26 00:13:28] Sistema iniciado - Monitorando pasta: /home/aldenisesouza11/Desktop/projetos/nf/sistema_automatico/input/
+[2025-09-26 00:13:44] Arquivo detectado: teste_001.txt
+[2025-09-26 00:13:44] ✅ Arquivo processado com sucesso: teste_001.txt
+[2025-09-26 00:22:41] NFePHP configurado com sucesso - Modo HOMOLOGAÇÃO
+[2025-09-26 00:22:41] Sistema iniciado - Monitorando pasta: /home/aldenisesouza11/Desktop/projetos/nf/sistema_automatico/input/
+[2025-09-26 00:22:53] Arquivo detectado: teste_completo.txt
+[2025-09-26 00:22:53] ❌ Erro ao processar teste_completo.txt: Este XML não é válido. Element '{http://www.portalfiscal.inf.br/nfe}infNFe', attribute 'Id': [facet 'pattern'] The value 'NFe352025092614674829000184550010000000011000000001' is not accepted by the pattern 'NFe[0-9]{44}'.
+
+Element '{http://www.portalfiscal.inf.br/nfe}tpAmb': This element is not expected. Expected is ( {http://www.portalfiscal.inf.br/nfe}cDV ).
+
+Element '{http://www.portalfiscal.inf.br/nfe}prod': Missing child element(s). Expected is ( {http://www.portalfiscal.inf.br/nfe}cEANTrib ).
+
+Element '{http://www.portalfiscal.inf.br/nfe}det': Missing child element(s). Expected is ( {http://www.portalfiscal.inf.br/nfe}imposto ).
+
+Element '{http://www.portalfiscal.inf.br/nfe}vProd': This element is not expected. Expected is ( {http://www.portalfiscal.inf.br/nfe}vICMSDeson ).
+
+Element '{http://www.portalfiscal.inf.br/nfe}infNFe': Missing child element(s). Expected is ( {http://www.portalfiscal.inf.br/nfe}transp ).
+
+
+[2025-09-26 00:22:54] Arquivo detectado: teste_completo.txt
+[2025-09-26 00:22:54] ✅ Arquivo processado com sucesso: teste_completo.txt
+[2025-09-26 02:53:27] Arquivo detectado: teste_20250926025326.txt
+[2025-09-26 02:53:27] ✅ Arquivo processado com sucesso: teste_20250926025326.txt
+[2025-09-26 02:53:54] Arquivo detectado: teste_20250926025354.txt
+[2025-09-26 02:53:54] ❌ Erro ao processar teste_20250926025354.txt: Este XML não é válido. Element '{http://www.portalfiscal.inf.br/nfe}infNFe', attribute 'Id': [facet 'pattern'] The value 'NFe352025092614674829000184550010000000011000000001' is not accepted by the pattern 'NFe[0-9]{44}'.
+
+Element '{http://www.portalfiscal.inf.br/nfe}tpAmb': This element is not expected. Expected is ( {http://www.portalfiscal.inf.br/nfe}cDV ).
+
+Element '{http://www.portalfiscal.inf.br/nfe}prod': Missing child element(s). Expected is ( {http://www.portalfiscal.inf.br/nfe}cEANTrib ).
+
+Element '{http://www.portalfiscal.inf.br/nfe}det': Missing child element(s). Expected is ( {http://www.portalfiscal.inf.br/nfe}imposto ).
+
+Element '{http://www.portalfiscal.inf.br/nfe}vProd': This element is not expected. Expected is ( {http://www.portalfiscal.inf.br/nfe}vICMSDeson ).
+
+Element '{http://www.portalfiscal.inf.br/nfe}infNFe': Missing child element(s). Expected is ( {http://www.portalfiscal.inf.br/nfe}transp ).
+
+
+[2025-09-26 02:53:55] Arquivo detectado: teste_20250926025354.txt
+[2025-09-26 02:53:55] ✅ Arquivo processado com sucesso: teste_20250926025354.txt
+[2025-09-26 02:55:48] Arquivo detectado: teste_20250926025548.txt
+[2025-09-26 02:55:48] ❌ Erro ao processar teste_20250926025548.txt: Este XML não é válido. Element '{http://www.portalfiscal.inf.br/nfe}infNFe', attribute 'Id': [facet 'pattern'] The value 'NFe352025092614674829000184550010000000011000000001' is not accepted by the pattern 'NFe[0-9]{44}'.
+
+Element '{http://www.portalfiscal.inf.br/nfe}tpAmb': This element is not expected. Expected is ( {http://www.portalfiscal.inf.br/nfe}cDV ).
+
+Element '{http://www.portalfiscal.inf.br/nfe}prod': Missing child element(s). Expected is ( {http://www.portalfiscal.inf.br/nfe}cEANTrib ).
+
+Element '{http://www.portalfiscal.inf.br/nfe}det': Missing child element(s). Expected is ( {http://www.portalfiscal.inf.br/nfe}imposto ).
+
+Element '{http://www.portalfiscal.inf.br/nfe}vProd': This element is not expected. Expected is ( {http://www.portalfiscal.inf.br/nfe}vICMSDeson ).
+
+Element '{http://www.portalfiscal.inf.br/nfe}infNFe': Missing child element(s). Expected is ( {http://www.portalfiscal.inf.br/nfe}transp ).
+
+
+[2025-09-26 02:55:49] Arquivo detectado: teste_20250926025548.txt
+[2025-09-26 02:55:49] ✅ Arquivo processado com sucesso: teste_20250926025548.txt

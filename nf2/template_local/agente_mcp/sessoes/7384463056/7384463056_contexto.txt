@@ -1,0 +1,7 @@
+
+[17:55:05] EXPLICACAO: Usuário quer que eu leia o arquivo coisa1.txt (houve erro de digitação anterior - ele disse "voisa1.txt" mas se referia a "coisa1.txt"). Ele quer que eu responda à pergunta que está no arquivo.
+--------------------------------------------------
+[17:55:05] COMANDO: Executando: ler coisa1.txt
+--------------------------------------------------
+[17:55:05] RESULTADO: Quem nasceu primeiro, o buraco ou a borda?
+--------------------------------------------------

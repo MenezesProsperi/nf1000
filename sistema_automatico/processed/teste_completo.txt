@@ -1,0 +1,10 @@
+Cliente CNPJ: 13537193000166
+Cliente Nome: TESTE HOMOLOGACAO AUTOMATICO LTDA
+Cliente Endereco: RUA TESTE HOMOLOGACAO
+Cliente Numero: 999
+Cliente Bairro: CENTRO
+Cliente CEP: 01000000
+Produto Codigo: TESTE-HOMOLOG-001
+Produto Nome: PRODUTO TESTE HOMOLOGACAO
+Produto Quantidade: 1
+Produto Valor: 1000.00

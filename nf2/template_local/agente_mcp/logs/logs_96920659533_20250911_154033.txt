@@ -1,0 +1,22 @@
+[2025-09-11 15:40:33.630] ============================================================
+[2025-09-11 15:40:33.630] SISTEMA DE LOGGING INICIADO
+[2025-09-11 15:40:33.630] Sessão: 96920659533
+[2025-09-11 15:40:33.630] Data/Hora: 2025-09-11 15:40:33
+[2025-09-11 15:40:33.630] Arquivo: logs_96920659533_20250911_154033.txt
+[2025-09-11 15:40:33.630] ============================================================
+
+[2025-09-11 15:40:40.421] ============================== NOVA CONVERSA ==============================
+[2025-09-11 15:40:40.421] [USUARIO→SISTEMA] Mensagem recebida (21 chars)
+[2025-09-11 15:40:40.421]   → Preview: olá! abra o navegador
+[2025-09-11 15:40:40.421] [SISTEMA→IA] Enviando prompt para API Claude (3625 chars)
+[2025-09-11 15:40:46.321] [IA→SISTEMA] Resposta recebida (477 chars) em 5.900s
+[2025-09-11 15:40:46.321]   → Preview: <usuario>
+Olá! Infelizmente, não tenho a capacidade de abrir o navegador ou executar aplicativos ext...
+[2025-09-11 15:40:46.322] [LOOP] Iteração 1 - Tempo decorrido: 0.0s
+[2025-09-11 15:40:46.323] [PROCESSAMENTO] Marcadores detectados: <usuario>:1
+[2025-09-11 15:40:46.323] [SISTEMA→USUARIO] Exibindo mensagem (456 chars)
+[2025-09-11 15:40:46.323]   → Preview: Olá! Infelizmente, não tenho a capacidade de abrir...
+[2025-09-11 15:40:46.323] ==================== FIM DA CONVERSA ====================
+[2025-09-11 15:40:46.323]   → Total de iterações: 1
+[2025-09-11 15:40:46.323]   → Tempo total: 5.902s
+[2025-09-11 15:40:46.323] 

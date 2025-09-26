@@ -1,0 +1,89 @@
+# Certificados digitais - MUITO IMPORTANTE! NUNCA VERSIONAR!
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+certificado.*
+
+# Dados sensíveis
+config.php
+config.json
+.env
+*.env.local
+
+# Arquivos temporários
+temp/
+tmp/
+*.tmp
+temp_cert.*
+
+# Logs e arquivos de processamento
+logs/
+*.log
+errors/
+processed/
+output/*.xml
+input/*.txt
+input/*.xml
+
+# Dependências
+vendor/
+node_modules/
+composer.lock
+package-lock.json
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+*~
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backups
+*.bak
+*.backup
+*.old
+backup/
+
+# Arquivos de teste
+teste_*.txt
+teste_*.xml
+*_teste.*
+*_test.*
+
+# Cache
+cache/
+*.cache
+
+# Sessões
+sessoes/
+sessions/
+
+# Documentos fiscais processados
+NFes_PRODUCAO/
+NFes_HOMOLOGACAO/
+danfes/
+*.pdf
+
+# Chaves de API
+api_keys.json
+chaves.txt
+keys/
+
+# Ambiente Python (se usar)
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Arquivos com dados pessoais
+*_pessoal.*
+*_privado.*
+dados_clientes/nf2/

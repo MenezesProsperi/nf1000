@@ -1,0 +1,3 @@
+A ia realiza sua própria gestão de contexto!
+
+ela gera sua própria solicitação e ela limpa seu próprio contexto! 

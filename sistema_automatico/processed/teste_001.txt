@@ -1,0 +1,10 @@
+Cliente CNPJ: 13537193000166
+Cliente Nome: EMPRESA TESTE AUTOMATICO LTDA
+Cliente Endereco: RUA TESTE AUTOMATICO
+Cliente Numero: 123
+Cliente Bairro: CENTRO
+Cliente CEP: 01000000
+Produto Codigo: TESTE-AUTO-001
+Produto Nome: PRODUTO TESTE AUTOMATICO
+Produto Quantidade: 2
+Produto Valor: 500.00

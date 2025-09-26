@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NFe xmlns="http://www.portalfiscal.inf.br/nfe">
+  <infNFe Id="NFe352025092614674829000184550010000000011000000001" versao="4.00">
+    <ide>
+      <cUF>35</cUF>
+      <cNF>32811739</cNF>
+      <natOp>Venda</natOp>
+      <mod>55</mod>
+      <serie>1</serie>
+      <nNF>5985</nNF>
+      <dhEmi>2025-09-26T00:22:54+00:00</dhEmi>
+      <tpNF>1</tpNF>
+      <idDest>1</idDest>
+      <cMunFG>3550308</cMunFG>
+      <tpImp>1</tpImp>
+      <tpEmis>1</tpEmis>
+      <tpAmb>2</tpAmb>
+      <finNFe>1</finNFe>
+      <indFinal>0</indFinal>
+      <indPres>2</indPres>
+    </ide>
+    <emit>
+      <CNPJ>14674829000184</CNPJ>
+      <xNome>MP COMERCIO DE TINTAS EPOXI LTDA</xNome>
+      <xFant>A CASA DO EPOXI</xFant>
+      <enderEmit>
+        <xLgr>Rua Siqueira Bueno</xLgr>
+        <nro>1326</nro>
+        <xBairro>Mooca</xBairro>
+        <cMun>3550308</cMun>
+        <xMun>São Paulo</xMun>
+        <UF>SP</UF>
+        <CEP>03173010</CEP>
+      </enderEmit>
+      <IE>118563285111</IE>
+      <CRT>1</CRT>
+    </emit>
+    <dest>
+      <CNPJ>13537193000166</CNPJ>
+      <xNome>TESTE HOMOLOGACAO AUTOMATICO LTDA</xNome>
+      <enderDest>
+        <xLgr>RUA TESTE HOMOLOGACAO</xLgr>
+        <nro>999</nro>
+        <xBairro>CENTRO</xBairro>
+        <cMun>3550308</cMun>
+        <xMun>São Paulo</xMun>
+        <UF>SP</UF>
+        <CEP>01000000</CEP>
+      </enderDest>
+      <indIEDest>9</indIEDest>
+    </dest>
+    <det nItem="1">
+      <prod>
+        <cProd>TESTE-HOMOLOG-001</cProd>
+        <cEAN>SEM GTIN</cEAN>
+        <xProd>PRODUTO TESTE HOMOLOGACAO</xProd>
+        <NCM>32089010</NCM>
+        <CFOP>5118</CFOP>
+        <uCom>UN</uCom>
+        <qCom>1</qCom>
+        <vUnCom>1000.00</vUnCom>
+        <vProd>1000</vProd>
+      </prod>
+    </det>
+    <total>
+      <ICMSTot>
+        <vBC>0.00</vBC>
+        <vICMS>0.00</vICMS>
+        <vProd>1000</vProd>
+        <vNF>1000</vNF>
+      </ICMSTot>
+    </total>
+  </infNFe>
+</NFe>

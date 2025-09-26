@@ -1,0 +1,136 @@
+PARÂMETROS VARIÁVEIS - NFe 4001:
+
+  🔢 IDENTIFICAÇÃO DA NFE:
+
+  - Id: NFe35250914674829000184550010000040011198584543 <<<< quem gera esse ID?
+  - cNF: 19858454 
+  - nNF: 4001 <<<<<<< sistema deve gerar esse número automaticamente a cada nova nota emitida com sucesso
+  - dhEmi: 2025-09-24T14:48:51-03:00
+  - cDV: 3
+
+  📝 NATUREZA DA OPERAÇÃO:
+
+  - natOp: Venda de mercadoria adquirida ou recebida de terceiros <<<<< deve ser padrão
+  - CFOP: 5405 (todos os produtos) <<<< SE O CNPJ DO CLIENTE E DE SP, ENTÃO ESSE É O CFOP
+  - idDest: 1 (intraestadual) <<<<<< SE O CNPJ É DE SP, ENTÃO
+
+  👤 DESTINATÁRIO (CLIENTE):
+
+  - CNPJ: 47152982000109 <<<< INFORMAÇÃO MAIS IMPORTANTE DE TODAS, A PARTIR DELA SE DEFINE CFOP, ETCV
+  - xNome: DMB Construções Ltda EPP
+  - xLgr: Al Venezuela
+  - nro: 458
+  - xBairro: Alphaville
+  - cMun: 3505708
+  - xMun: Barueri
+  - UF: SP
+  - CEP: 06470280
+  - fone: 1197383680
+  - indIEDest: 1
+  - IE: 206797914110
+  - email: comercial@dmbconstrutora.com.br
+
+  📦 PRODUTOS:
+
+  Item 1:
+  - nItem: 1
+  - cProd: RAL6017-15L
+  - xProd: TINTA EPOXI DUPLA FUNÇÃO 15L RAL 6017 <<<<< este produto é o componente A do kit, composto por tinta e catalisador (componentes A e B) O sistema irá receber apenas a informação do componente A e adicionar automaticamente o componente B
+  - qCom: 2.0000 <<<< ESSA É A QUANTIDADE DE TINTA DEFINIDA PELO USUÁRIO
+  - vUnCom: 1375.2000000000 <<<< PREÇO DA TINTA DEFINIDO PELO USUÁŔIO
+  - vProd: 2750.40 <<<<< DEVE SER CALCULADO AUTOMATICAMENTE A PARTIR DE vUnCom
+  - qTrib: 2.0000 <<<< deve refletir automaticamente o qCom
+  - vUnTrib: 1375.2000000000 <<<< deve refletir automaticamente o valor de ovUnCom
+
+  Item 2:
+  - nItem: 2 <<<<< mesma quantidade do componente A (o componente A é de 15 litros, então o componente b, o catalisador equivalente, é o de 3 litros)
+  - cProd: CAT-3L <<<< componente b que acompanha o balde de 15 litros
+  - xProd: CATALISADOR 3 LTS <<<< componente b que acompanha o balde de 15 litros
+  - qCom: 2.0000 <<<<< o restante segue a mesma lógica mencionada anteriormente
+  - vUnCom: 343.8000000000
+  - vProd: 687.60
+  - qTrib: 2.0000
+  - vUnTrib: 343.8000000000
+
+  Item 3:
+  - nItem: 3
+  - cProd: RAL3013-3L <<<< aqui o exemplo do kit do galão de 3,6 litros. é composto do componente A de 3 litros e do componente b de 3,6 litros. 
+  - xProd: TINTA EPOXI DUPLA FUNÇÃO 3L RAL 3013 
+  - qCom: 2.0000
+  - vUnCom: 319.0000000000
+  - vProd: 638.00
+  - qTrib: 2.0000
+  - vUnTrib: 319.0000000000
+
+  Item 4:
+  - nItem: 4
+  - cProd: CAT-0.6L
+  - xProd: CATALISADOR 600ML
+  - qCom: 2.0000
+  - vUnCom: 78.0000000000
+  - vProd: 156.00
+  - qTrib: 2.0000
+  - vUnTrib: 78.0000000000
+
+  💰 VALORES E TOTAIS:
+
+  - vProd: 4232.00 o valor deverá ser calculado automaticamente pelo sistema
+  - vNF: 4232.00
+
+  🚚 TRANSPORTE:
+
+  - modFrete: 1 (por conta do destinatário) <<<< informação padrão
+
+  💳 COBRANÇA:
+
+  - nFat: 4001 <<<< gerado automaticamente pelo sistema
+  - vOrig: 4232.00 <<<< inserido automaticamente pelo sistema
+  - vDesc: 0.00 <<<<<valor padrão
+  - vLiq: 4232.00 <<<<<<< inserido automaticamente
+  - nDup: 001 <<<<< valor padrão
+  - dVenc: 2025-10-22 <<<< definido automaticamente pelo sistema: data da emissão da nota
+  - vDup: 4232.00 <<<< inserido automaticamente pelo sistema
+
+  💰 PAGAMENTO:
+
+  - indPag= 1  <<<<<<  Indicador da forma de pagamento (0=Pagamento à vista, 1=Pagamento à prazo) <<<< valor depende de tpag, se tPag à vista, então indPag = 0, se tPag não à vista, então tPag = 1
+  - tPag: 15 (boleto bancário) <<<<<<<< buscar os códigos corretos para cada método de pagamento praticado recebido or nossa empresa
+  - vPag: 4232.00
+
+  📄 INFORMAÇÕES ADICIONAIS:
+
+  - infCpl: DOCUMENTO EMITIDO POR ME OU EPP OPTANTE PELO SIMPLES NACIONAL NÃO GERA DIREITO A CRÉDITO FISCAL DE ISS E IPI. CONF ART 313 RICMS V
+  PAGAMENTO: BOLETO BANCÁRIO EM 28 DIAS ÚTEIS <<<<< apenas essas informações são relevantes
+
+
+  ✅ O QUE ENTENDI:
+
+  📋 ESTRUTURA COMPLETA OBRIGATÓRIA:
+
+  1. TODOS os campos do xml-PADRAO.txt são obrigatórios
+  2. Estrutura deve ser IDÊNTICA - sem simplificações
+  3. 279 linhas completas - cada campo tem função específica
+
+  🔄 CAMPOS VARIÁVEIS (que mudam por nota):
+
+  Do arquivo de texto do usuário:
+  - Cliente: CNPJ, Nome, Endereço completo
+  - Produtos: Código, Nome, Quantidade, Valor unitário
+  - Data/hora de emissão
+  - Número sequencial da NFe
+  - Chave de acesso (calculada)
+
+  Fixos da empresa (nunca mudam):
+  - Emitente: MP Tintas completo
+  - Configurações fiscais: Simples Nacional
+  - Impostos: estrutura ICMSSN101 sempre igual
+  - NCM, CFOP: padrão para tintas epoxi
+
+  💡 ESTRATÉGIA CORRETA:
+
+  1. Template COMPLETO com base no xml-PADRAO.txt
+  2. Substituir apenas os dados variáveis marcados
+  3. Manter TUDO igual: impostos, estrutura, campos obrigatórios
+  4. Calcular valores totais corretamente
+
+  Agora entendo que preciso usar a estrutura COMPLETA de 279 linhas, não versão simplificada!

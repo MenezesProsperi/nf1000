@@ -1,0 +1,79 @@
+# EXEMPLO DE FORMATO DE ARQUIVO DE ENTRADA PARA O SISTEMA AUTOMÁTICO DE NFe
+# Linhas começando com # são ignoradas (comentários)
+# Use o formato chave: valor
+
+# ============================================
+# DADOS DA NOTA FISCAL
+# ============================================
+numero_nfe: 5001
+serie: 1
+natureza_operacao: Venda de mercadoria
+ambiente: 1
+
+# ============================================
+# DADOS DO CLIENTE/DESTINATÁRIO
+# ============================================
+cliente_nome: DMB CONSTRUTORA LTDA EPP
+cliente_cnpj: 13537193000166
+cliente_ie: 509008870117
+cliente_endereco: RUA RIO DE JANEIRO
+cliente_numero: 870
+cliente_complemento: FUNDOS
+cliente_bairro: CENTRO
+cliente_cidade: PARAPUA
+cliente_codigo_cidade: 3536208
+cliente_uf: SP
+cliente_cep: 17730-000
+cliente_telefone: 11 97383-680
+cliente_email: comercial@dmbconstrutora.com.br
+
+# ============================================
+# PRODUTOS (podem ter múltiplos)
+# ============================================
+# Produto 1
+produto_codigo: RAL7035-15L
+produto_descricao: TINTA EPOXI DUPLA FUNCAO 15L CINZA CLARO
+produto_ncm: 32089010
+produto_cfop: 5118
+produto_unidade: UN
+produto_quantidade: 10
+produto_valor_unitario: 1071.43
+produto_valor_total: 10714.30
+
+# Produto 2
+produto_codigo: RAL5012-15L
+produto_descricao: TINTA EPOXI DUPLA FUNCAO 15L AZUL
+produto_ncm: 32089010
+produto_cfop: 5118
+produto_unidade: UN
+produto_quantidade: 4
+produto_valor_unitario: 1071.43
+produto_valor_total: 4285.72
+
+# Produto 3
+produto_codigo: CAT-3L
+produto_descricao: CATALISADOR 3 LTS
+produto_ncm: 32089010
+produto_cfop: 5118
+produto_unidade: UN
+produto_quantidade: 14
+produto_valor_unitario: 357.14
+produto_valor_total: 4999.96
+
+# ============================================
+# TRANSPORTE
+# ============================================
+modalidade_frete: CIF
+transportadora_nome: TRANSLIGUE TRANSP SERVICOS LTDA
+transportadora_cnpj: 03629957000602
+
+# ============================================
+# PAGAMENTO
+# ============================================
+forma_pagamento: boleto
+prazo_pagamento: 30 dias
+
+# ============================================
+# INFORMAÇÕES ADICIONAIS
+# ============================================
+observacoes: VENDA DE TINTAS EPOXI E CATALISADORES - ENTREGA EM 5 DIAS ÚTEIS

@@ -1,0 +1,10 @@
+Cliente CNPJ: 13537193000166
+Cliente Nome: 208 EDERSON WILLIAN TEIXEIRA LTDA
+Cliente Endereco: RUA RIO DE JANEIRO
+Cliente Numero: 870
+Cliente Bairro: CENTRO
+Cliente CEP: 17730000
+Produto Codigo: RAL7035-15L
+Produto Nome: TINTA EPOXI DUPLA FUNCAO 15L CINZA CLARO
+Produto Quantidade: 5
+Produto Valor: 1071.43

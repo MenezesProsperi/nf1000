@@ -1,0 +1,66 @@
+[2025-09-13 12:26:30.618] ============================================================
+[2025-09-13 12:26:30.618] SISTEMA DE LOGGING INICIADO
+[2025-09-13 12:26:30.618] Sessão: 18964802234
+[2025-09-13 12:26:30.618] Data/Hora: 2025-09-13 12:26:30
+[2025-09-13 12:26:30.618] Arquivo: logs_18964802234_20250913_122630.txt
+[2025-09-13 12:26:30.618] ============================================================
+
+[2025-09-13 12:26:35.413] ============================== NOVA CONVERSA ==============================
+[2025-09-13 12:26:35.413] [USUARIO→SISTEMA] Mensagem recebida (8 chars)
+[2025-09-13 12:26:35.413]   → Preview: Bom dia!
+[2025-09-13 12:26:35.415] [SISTEMA→IA] Enviando prompt para API Claude (3612 chars)
+[2025-09-13 12:26:38.153] [IA→SISTEMA] Resposta recebida (270 chars) em 2.737s
+[2025-09-13 12:26:38.153]   → Preview: <usuario>
+Bom dia! Como posso ajudá-lo hoje? 
+
+Sou um assistente MCP capaz de conversar diretamente ...
+[2025-09-13 12:26:38.153] [LOOP] Iteração 1 - Tempo decorrido: 0.0s
+[2025-09-13 12:26:38.154] [PROCESSAMENTO] Marcadores detectados: <usuario>:1
+[2025-09-13 12:26:38.154] [SISTEMA→USUARIO] Exibindo mensagem (249 chars)
+[2025-09-13 12:26:38.154]   → Preview: Bom dia! Como posso ajudá-lo hoje? 
+
+Sou um assist...
+[2025-09-13 12:26:38.154] ==================== FIM DA CONVERSA ====================
+[2025-09-13 12:26:38.154]   → Total de iterações: 1
+[2025-09-13 12:26:38.154]   → Tempo total: 2.741s
+[2025-09-13 12:26:38.154] 
+[2025-09-13 12:27:20.099] ============================== NOVA CONVERSA ==============================
+[2025-09-13 12:27:20.099] [USUARIO→SISTEMA] Mensagem recebida (42 chars)
+[2025-09-13 12:27:20.099]   → Preview: qual é o conteúdo do arquivo "coisa1.txt"?
+[2025-09-13 12:27:20.099] [SISTEMA→IA] Enviando prompt para API Claude (4000 chars)
+[2025-09-13 12:27:23.327] [IA→SISTEMA] Resposta recebida (317 chars) em 3.228s
+[2025-09-13 12:27:23.328]   → Preview: <mcp>
+ler coisa1.txt
+</mcp>
+
+<contexto-mcp>
+Usuário solicitou: Ver o conteúdo do arquivo "coisa1.txt...
+[2025-09-13 12:27:23.328] [LOOP] Iteração 1 - Tempo decorrido: 0.0s
+[2025-09-13 12:27:23.328] [PROCESSAMENTO] Marcadores detectados: <usuario>:1 <mcp>:1 <contexto-mcp>:1
+[2025-09-13 12:27:23.328] [CONTEXTO-MCP] Adicionando contexto (175 chars)
+[2025-09-13 12:27:23.328]   → Preview: Usuário solicitou: Ver o conteúdo do arquivo "cois...
+[2025-09-13 12:27:23.329] [INFO] Ignorando <usuario> pois há comandos <mcp> para processar primeiro
+[2025-09-13 12:27:23.329] [MCP] Comando a executar: "ler coisa1.txt"
+[2025-09-13 12:27:23.390] [SISTEMA→IA] Enviando resultados MCP (30 chars)
+[2025-09-13 12:27:23.390] [SISTEMA→IA] Enviando prompt para API Claude (4448 chars)
+[2025-09-13 12:27:29.084] [IA→SISTEMA] Resposta recebida (433 chars) em 5.694s
+[2025-09-13 12:27:29.085]   → Preview: <usuario>
+O conteúdo do arquivo "coisa1.txt" é:
+
+**5641**
+
+O arquivo contém apenas este número. Se p...
+[2025-09-13 12:27:29.085] [LOOP] Iteração 2 - Tempo decorrido: 5.8s
+[2025-09-13 12:27:29.085] [PROCESSAMENTO] Marcadores detectados: <usuario>:1 <contexto-mcp>:1
+[2025-09-13 12:27:29.085] [CONTEXTO-MCP] Adicionando contexto (190 chars)
+[2025-09-13 12:27:29.085]   → Preview: [12:27:25] CONCLUÍDO: Tarefa finalizada com sucess...
+[2025-09-13 12:27:29.085] [SISTEMA→USUARIO] Exibindo mensagem (189 chars)
+[2025-09-13 12:27:29.085]   → Preview: O conteúdo do arquivo "coisa1.txt" é:
+
+**5641**
+
+O...
+[2025-09-13 12:27:29.086] ==================== FIM DA CONVERSA ====================
+[2025-09-13 12:27:29.086]   → Total de iterações: 2
+[2025-09-13 12:27:29.086]   → Tempo total: 8.987s
+[2025-09-13 12:27:29.086] 

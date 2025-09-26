@@ -1,0 +1,10 @@
+[
+  {
+    "usuario": "Olá!",
+    "claude": "Olá! 👋\n\nSou seu assistente MCP e estou pronto para ajudá-lo! Posso tanto conversar com você diretamente quanto executar operações no sistema de arquivos do seu computador.\n\nAlgumas coisas que posso fazer:\n- **Gerenciar arquivos**: criar, ler, editar, deletar arquivos e pastas\n- **Explorar diretórios**: listar conteúdo de pastas\n- **Buscar arquivos**: encontrar arquivos por nome ou conteúdo\n- **Tarefas complexas**: usar meu sistema de contexto para projetos maiores\n\nEm que posso ajudá-lo hoje?"
+  },
+  {
+    "usuario": "abra o navegador",
+    "claude": "Infelizmente, não tenho a capacidade de abrir o navegador ou outros aplicativos do sistema. Meus comandos são limitados apenas à manipulação do sistema de arquivos (ler, escrever, listar, deletar e procurar arquivos).\n\nAs operações que posso realizar são:\n- **ler** - visualizar conteúdo de arquivos\n- **escrever** - criar ou modificar arquivos\n- **listar** - mostrar arquivos e pastas de um diretório\n- **deletar** - remover arquivos ou pastas vazias\n- **procurar** - buscar arquivos por nome ou conteúdo\n\nPara abrir o navegador, você precisaria fazer isso manualmente ou usar outras ferramentas do sistema operacional. Posso ajudá-lo com alguma tarefa relacionada a arquivos?"
+  }
+]

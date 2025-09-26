@@ -1,0 +1,10 @@
+[
+  {
+    "usuario": "Bom dia!",
+    "claude": "Bom dia! Como posso ajudá-lo hoje? \n\nSou um assistente MCP capaz de conversar diretamente com você e também de executar operações no sistema de arquivos local (como ler, escrever, listar, deletar e procurar arquivos).\n\nO que gostaria que eu fizesse?"
+  },
+  {
+    "usuario": "qual é o conteúdo do arquivo \"coisa1.txt\"?",
+    "claude": "O conteúdo do arquivo \"coisa1.txt\" é:\n\n**5641**\n\nO arquivo contém apenas este número. Se precisar de mais alguma coisa relacionada a este arquivo ou qualquer outra operação, é só me avisar!"
+  }
+]

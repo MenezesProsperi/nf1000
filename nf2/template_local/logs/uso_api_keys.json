@@ -1,0 +1,32 @@
+{
+  "chave_1": {
+    "total_usos": 7,
+    "ultimo_uso": "2025-09-13T12:26:35.416071",
+    "erros": 0
+  },
+  "chave_2": {
+    "total_usos": 7,
+    "ultimo_uso": "2025-09-13T12:27:20.099594",
+    "erros": 0
+  },
+  "chave_3": {
+    "total_usos": 7,
+    "ultimo_uso": "2025-09-13T12:27:23.390969",
+    "erros": 0
+  },
+  "chave_4": {
+    "total_usos": 6,
+    "ultimo_uso": "2025-09-13T12:21:38.407045",
+    "erros": 0
+  },
+  "chave_5": {
+    "total_usos": 3,
+    "ultimo_uso": "2025-09-13T12:21:38.406661",
+    "erros": 0
+  },
+  "chave_6": {
+    "total_usos": 3,
+    "ultimo_uso": "2025-09-13T12:21:38.406745",
+    "erros": 0
+  }
+}

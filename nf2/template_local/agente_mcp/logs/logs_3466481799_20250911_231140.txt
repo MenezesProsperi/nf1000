@@ -1,0 +1,24 @@
+[2025-09-11 23:11:40.938] ============================================================
+[2025-09-11 23:11:40.938] SISTEMA DE LOGGING INICIADO
+[2025-09-11 23:11:40.938] Sessão: 3466481799
+[2025-09-11 23:11:40.938] Data/Hora: 2025-09-11 23:11:40
+[2025-09-11 23:11:40.938] Arquivo: logs_3466481799_20250911_231140.txt
+[2025-09-11 23:11:40.938] ============================================================
+
+[2025-09-11 23:11:46.339] ============================== NOVA CONVERSA ==============================
+[2025-09-11 23:11:46.339] [USUARIO→SISTEMA] Mensagem recebida (3 chars)
+[2025-09-11 23:11:46.339]   → Preview: OLÁ
+[2025-09-11 23:11:46.340] [SISTEMA→IA] Enviando prompt para API Claude (3607 chars)
+[2025-09-11 23:11:50.181] [IA→SISTEMA] Resposta recebida (299 chars) em 3.841s
+[2025-09-11 23:11:50.181]   → Preview: <usuario>
+Olá! Sou seu assistente MCP e estou aqui para ajudá-lo. Posso:
+
+- Responder suas perguntas...
+[2025-09-11 23:11:50.182] [LOOP] Iteração 1 - Tempo decorrido: 0.0s
+[2025-09-11 23:11:50.183] [PROCESSAMENTO] Marcadores detectados: <usuario>:1
+[2025-09-11 23:11:50.183] [SISTEMA→USUARIO] Exibindo mensagem (278 chars)
+[2025-09-11 23:11:50.183]   → Preview: Olá! Sou seu assistente MCP e estou aqui para ajud...
+[2025-09-11 23:11:50.183] ==================== FIM DA CONVERSA ====================
+[2025-09-11 23:11:50.183]   → Total de iterações: 1
+[2025-09-11 23:11:50.183]   → Tempo total: 3.844s
+[2025-09-11 23:11:50.183] 

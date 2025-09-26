@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "file-server": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "env": {
+        "MCP_BASE_DIR": "."
+      }
+    }
+  }
+}

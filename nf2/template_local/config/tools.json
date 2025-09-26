@@ -1,0 +1,24 @@
+{
+  "tools": {
+    "read_file": {
+      "aliases": ["ler", "leia", "mostrar", "mostre", "exibir"],
+      "descricao": "Lê conteúdo de um arquivo"
+    },
+    "write_file": {
+      "aliases": ["escrever", "escreva", "criar", "crie", "salvar"],
+      "descricao": "Escreve conteúdo em um arquivo"
+    },
+    "list_files": {
+      "aliases": ["listar", "liste", "ls"],
+      "descricao": "Lista arquivos em uma pasta"
+    },
+    "delete_file": {
+      "aliases": ["deletar", "delete", "remover", "remova", "apagar"],
+      "descricao": "Deleta arquivo ou pasta vazia"
+    },
+    "search_files": {
+      "aliases": ["procurar", "procure", "buscar", "busque", "encontrar", "encontre"],
+      "descricao": "Busca arquivos por padrão"
+    }
+  }
+}

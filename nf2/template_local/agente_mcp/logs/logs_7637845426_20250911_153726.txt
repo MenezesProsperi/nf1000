@@ -1,0 +1,41 @@
+[2025-09-11 15:37:26.152] ============================================================
+[2025-09-11 15:37:26.152] SISTEMA DE LOGGING INICIADO
+[2025-09-11 15:37:26.152] Sessão: 7637845426
+[2025-09-11 15:37:26.152] Data/Hora: 2025-09-11 15:37:26
+[2025-09-11 15:37:26.152] Arquivo: logs_7637845426_20250911_153726.txt
+[2025-09-11 15:37:26.152] ============================================================
+
+[2025-09-11 15:37:30.782] ============================== NOVA CONVERSA ==============================
+[2025-09-11 15:37:30.782] [USUARIO→SISTEMA] Mensagem recebida (4 chars)
+[2025-09-11 15:37:30.782]   → Preview: Olá!
+[2025-09-11 15:37:30.782] [SISTEMA→IA] Enviando prompt para API Claude (3608 chars)
+[2025-09-11 15:37:34.928] [IA→SISTEMA] Resposta recebida (518 chars) em 4.146s
+[2025-09-11 15:37:34.928]   → Preview: <usuario>
+Olá! 👋
+
+Sou seu assistente MCP e estou pronto para ajudá-lo! Posso tanto conversar com voc...
+[2025-09-11 15:37:34.929] [LOOP] Iteração 1 - Tempo decorrido: 0.0s
+[2025-09-11 15:37:34.929] [PROCESSAMENTO] Marcadores detectados: <usuario>:1
+[2025-09-11 15:37:34.929] [SISTEMA→USUARIO] Exibindo mensagem (497 chars)
+[2025-09-11 15:37:34.929]   → Preview: Olá! 👋
+
+Sou seu assistente MCP e estou pronto para...
+[2025-09-11 15:37:34.930] ==================== FIM DA CONVERSA ====================
+[2025-09-11 15:37:34.930]   → Total de iterações: 1
+[2025-09-11 15:37:34.930]   → Tempo total: 4.148s
+[2025-09-11 15:37:34.930] 
+[2025-09-11 15:37:44.066] ============================== NOVA CONVERSA ==============================
+[2025-09-11 15:37:44.066] [USUARIO→SISTEMA] Mensagem recebida (16 chars)
+[2025-09-11 15:37:44.066]   → Preview: abra o navegador
+[2025-09-11 15:37:44.067] [SISTEMA→IA] Enviando prompt para API Claude (4222 chars)
+[2025-09-11 15:37:48.753] [IA→SISTEMA] Resposta recebida (698 chars) em 4.686s
+[2025-09-11 15:37:48.753]   → Preview: <usuario>
+Infelizmente, não tenho a capacidade de abrir o navegador ou outros aplicativos do sistema...
+[2025-09-11 15:37:48.753] [LOOP] Iteração 1 - Tempo decorrido: 0.0s
+[2025-09-11 15:37:48.753] [PROCESSAMENTO] Marcadores detectados: <usuario>:1
+[2025-09-11 15:37:48.754] [SISTEMA→USUARIO] Exibindo mensagem (677 chars)
+[2025-09-11 15:37:48.754]   → Preview: Infelizmente, não tenho a capacidade de abrir o na...
+[2025-09-11 15:37:48.754] ==================== FIM DA CONVERSA ====================
+[2025-09-11 15:37:48.754]   → Total de iterações: 1
+[2025-09-11 15:37:48.754]   → Tempo total: 4.688s
+[2025-09-11 15:37:48.754] 
